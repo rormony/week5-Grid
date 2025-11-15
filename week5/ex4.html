@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        *{
+
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            border: none;
+            outline: none;
+            font-family: sans-serif;
+        }
+        .container{
+            width: 100%;
+            margin: auto;
+            display: grid;
+        }
+        .main-sidebar{
+            display: flex;
+            height: 100vh;
+
+        }
+        .sidebar{
+           /* position: sticky; */
+            top: 0;
+            left: 0;
+            width: 110px;
+            height: 100vh;
+            background-color: rgb(95, 0, 203);
+            padding:  0 20px;
+            color: white;
+            overflow: hidden;
+        }
+        .sidebar:hover{
+            width: 250px;
+            transition: all 0.5s ease;
+        }
+        .logo{
+            height: 80px;
+            padding: 18px;
+        }
+        .menu{
+            height: 80%;
+            list-style: none;
+            padding: 0;
+        }
+        .menu li{
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .menu li:hover, .active{
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        .menu a{
+            color: white;
+            text-decoration: none;
+            display: flex;
+            font-size: 18px;
+            align-items: center;
+            gap: 20px;
+        }
+        .menu  span{
+            overflow: hidden;
+        }
+        .logout span{
+            overflow: hidden;
+        }
+         .menu i{
+            font-size: 16px;
+         }
+         /* .logout{
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            
+         } */
+         .heading{
+            border: solid 1px gray;
+            width: 100%;
+            
+            margin: 20px;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 3px 3px 3px gray;
+         }
+         .header h2{
+            font-size: 18px;
+         }
+         .main{
+            margin-top: 20px;
+            
+         }
+         .card{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 10px;
+         }
+         .card .card1{
+            background-color: rgb(221, 185, 117);
+            padding: 18px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-around;
+         }
+        .card-logo1 i{
+            color: rgb(254, 75, 9);
+            font-size: 30px;
+         }
+         .card-logo1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+         }
+         
+         .card .card2{
+            background-color: rgb(113, 177, 234);
+            padding: 18px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-around;
+         }
+         .card-logo2 i{
+            color: rgb(16, 144, 218);
+            font-size: 30px;
+         }
+         .card-logo2{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+         }
+         .card .card3{
+            background-color: rgb(240, 118, 238);
+            padding: 18px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-around;
+         }
+         .card-logo3 i{
+            color: rgb(254, 9, 209);
+            font-size: 30px;
+         }
+         .card-logo3{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+         }
+         .card .card4{
+            background-color: rgb(78, 81, 237);
+            padding: 18px;
+            
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-around;
+         }
+         .card-logo4 i{
+            color: rgb(25, 9, 254);
+            font-size: 30px;
+         }
+         .card-logo4{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+         }
+         h4{
+            font-size: 8px;
+            color: rgb(96, 95, 95);
+         }
+         table{
+            width: 100%;
+            padding: 18px;
+            justify-content: center;
+            align-items: center;
+            border: none;
+           
+         }
+        tr,th,td{
+            padding: 18px;
+            align-items: center;
+            text-align: center;
+            
+         }
+         #row1{
+            background-color: rgb(174, 104, 238);
+            
+         }
+         #row2{
+            background-color: rgb(194, 190, 190);
+            
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main-sidebar">
+                <div class="sidebar">
+                <div class="logo">
+                <div class="menu">
+                    <li class="active">
+                        <a href="#">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashborat</span>
+                        </a>
+                        
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fas fa-user"></i>
+                            <span>Profile</span>
+                        </a>
+                        
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Statistics</span>
+                        </a>
+                        
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fas fa-briefcase"></i>
+                            <span>Careers</span>
+                        </a>
+                        
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fas fa-question-circle"></i>
+                            <span>FAQ</span>
+                        </a>
+                        
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fas fa-star"></i>
+                            <span>Testimonials</span>
+                        </a>
+                        
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="fas fa-cog"></i>
+                            <span>setting</span>
+                        </a>
+                        
+                    </li>
+                    <li class="logout">
+                        <a href="#">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Dashborat</span>
+                        </a>
+                        
+                    </li>
+                </div>
+            </div>
+            </div>
+        
+            <div class="heading">
+                <div class="header">
+                    <h2>Dashboart</h2>
+                </div>
+                
+
+                <div class="main">
+                    <h3 style="font-size: small; color: rgb(100, 48, 148); padding-bottom: 5px;">Today's data</h3>
+                    <div class="card">
+                        <div class="card1">
+                            <div class="card-txt">
+                                <h4>Payment amount</h4>
+                                <p>$500.00</p><br><br>
+                                <p>**** **** **** 3484</p>
+                            </div>
+                            <div class="card-logo1">
+                                <i class="fa-solid fa-dollar-sign"></i>
+                                </div>
+                           
+
+                        </div>
+                        <div class="card2">
+                             <div class="card-txt">
+                                <h4>Payment ordert</h4>
+                                <p>$200.00</p><br><br>
+                                <p>**** **** **** 3484</p>
+                            </div>
+                            <div class="card-logo2">
+                               <i class="fa-solid fa-bars"></i>
+                             </div>
+                        </div>
+
+                         <div class="card3">
+                             <div class="card-txt">
+                                <h4>Payment customer</h4>
+                                <p>$350.00</p><br><br>
+                                <p>**** **** **** 3484</p>
+                            </div>
+                            <div class="card-logo3">
+                               <i class="fa-solid fa-people-group"></i>
+                             </div>
+                        </div>
+
+                        <div class="card4">
+                            <div class="card-txt">
+                                <h4>Payment proceed</h4>
+                                <p>$150.00</p><br><br>
+                                <p>**** **** **** 3484</p>
+                            </div>
+                            <div class="card-logo4">
+                               <i class="fa-solid fa-check"></i>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <table >
+                    <tr id="row1">
+                        <th>Date</th>
+                        <th>Transaction Type</th>
+                        <th>Description</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                        
+
+                    </tr>
+                    <tr id="row2">
+                        <td>2023-05-01</td>
+                        <td>Expenses</td>
+                        <td>Office Supplies</td>
+                        <td>$250</td>
+                        <td>Office Expenses</td>
+                        <td>Pending</td>
+                        <td>Edit</td>
+                    </tr>
+                    <tr>
+                        <td>2023-05-01</td>
+                        <td>Expenses</td>
+                        <td>Office Supplies</td>
+                        <td>$500</td>
+                        <td>Office Expenses</td>
+                        <td>Pending</td>
+                        <td>Edit</td>
+                    </tr>
+                    <tr id="row2">
+                        <td>2023-05-01</td>
+                        <td>Expenses</td>
+                        <td>Office Supplies</td>
+                        <td>$250</td>
+                        <td>Office Expenses</td>
+                        <td>Pending</td>
+                        <td>Edit</td>
+                    </tr>
+                    <tr>
+                        <td>2023-05-01</td>
+                        <td>Expenses</td>
+                        <td>Office Supplies</td>
+                        <td>$300</td>
+                        <td>Office Expenses</td>
+                        <td>Pending</td>
+                        <td>Edit</td>
+                    </tr>
+                    <tr id="row1">
+                        <td>Total: $1000.00</td>
+                    </tr>
+                </table>
+            </div>
+
+            
+
+        </div>
+
+    
+    
+    </div>
+    
+       
+    
+</body>
+
+
+
+
+
+</html>
